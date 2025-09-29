@@ -1,0 +1,35 @@
+🔐 Using Node.js auth endpoint: /api/user
+queryClient.ts:216 🔐 Query Debug: {url: '/api/user', fullUrl: '/api/user', backend: 'node', isAuthQuery: true}
+use-auth.tsx:57 Auth hook state: {user: undefined, error: null, isLoading: true}
+queryClient.ts:223  GET https://3469a3b5-7219-44a7-9970-13c79aa00f74-00-36bydnjd7dkdo.riker.replit.dev/api/user 401 (Unauthorized)
+(anonymous) @ queryClient.ts:223
+authQueryFn @ queryClient.ts:271
+fetchFn @ @tanstack_react-query.js?v=dbe05b80:840
+run @ @tanstack_react-query.js?v=dbe05b80:494
+start @ @tanstack_react-query.js?v=dbe05b80:536
+fetch @ @tanstack_react-query.js?v=dbe05b80:926
+executeFetch_fn @ @tanstack_react-query.js?v=dbe05b80:2211
+onSubscribe @ @tanstack_react-query.js?v=dbe05b80:1898
+subscribe @ @tanstack_react-query.js?v=dbe05b80:24
+(anonymous) @ @tanstack_react-query.js?v=dbe05b80:3022
+subscribeToStore @ chunk-RPCDYKBN.js?v=dbe05b80:11984
+commitHookEffectListMount @ chunk-RPCDYKBN.js?v=dbe05b80:16915
+commitPassiveMountOnFiber @ chunk-RPCDYKBN.js?v=dbe05b80:18156
+commitPassiveMountEffects_complete @ chunk-RPCDYKBN.js?v=dbe05b80:18129
+commitPassiveMountEffects_begin @ chunk-RPCDYKBN.js?v=dbe05b80:18119
+commitPassiveMountEffects @ chunk-RPCDYKBN.js?v=dbe05b80:18109
+flushPassiveEffectsImpl @ chunk-RPCDYKBN.js?v=dbe05b80:19490
+flushPassiveEffects @ chunk-RPCDYKBN.js?v=dbe05b80:19447
+performSyncWorkOnRoot @ chunk-RPCDYKBN.js?v=dbe05b80:18868
+flushSyncCallbacks @ chunk-RPCDYKBN.js?v=dbe05b80:9119
+commitRootImpl @ chunk-RPCDYKBN.js?v=dbe05b80:19432
+commitRoot @ chunk-RPCDYKBN.js?v=dbe05b80:19277
+finishConcurrentRender @ chunk-RPCDYKBN.js?v=dbe05b80:18805
+performConcurrentWorkOnRoot @ chunk-RPCDYKBN.js?v=dbe05b80:18718
+workLoop @ chunk-RPCDYKBN.js?v=dbe05b80:197
+flushWork @ chunk-RPCDYKBN.js?v=dbe05b80:176
+performWorkUntilDeadline @ chunk-RPCDYKBN.js?v=dbe05b80:384Understand this error
+queryClient.ts:229 🔐 401 Unauthorized detected for: /api/user
+queryClient.ts:232 🔐 Returning null for 401
+use-auth.tsx:57 Auth hook state: {user: null, error: null, isLoading: false}
+use-auth.tsx:57 Auth hook state: {user: null, error: null, isLoading: false}
